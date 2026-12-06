@@ -283,8 +283,8 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemaone-dash-abscbn
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/1280px-Cinema_One_2013_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal",Cinema One PH (Cignal)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=55eddd1e157e4c3b830866e4679e7032:525030e984567ba8df0af80660952368
-https://abslive.akamaized.net/dash/live/2099522/c1ph/manifest.mpd
+#KODIPROP:inputstream.adaptive.license_key=58d0e56991194043b8fb82feb4db7276:c116c612201e178193693eced13d7319
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemaone-dash-abscbnono/7e03bcf3-0594-42d5-bdb2-1e493c433772/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/1280px-Cinema_One_2013_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal",Cinema One PH (Converge)
 http://136.158.97.2:6610/001/2/ch00000090990000001283/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Br2cQyuTRlDkHeiqeVidUqqytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001548&contentid=ch00000000000000001548&videoid=ch00000090990000001283&recommendtype=0&userid=1041236685526&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=852NEU8T1ZOXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
@@ -316,7 +316,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/bw5g1vx3k9/out/v
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=aa8aebe35ccc4541b7ce6292efcb1bfb:f06b6031a3604cc6708c14d83f1a1b27
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemo-dash-abscbnono/index.mpd
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemo-dash-abscbnono/0e2e14ba-aab4-4402-9a3a-73f21713181a/index.mpd
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/russel/images/f/f2/Cine_Mo%21_3D_Logo_2011.png" group-title="Converge" tvg-id="cinemo.ph", Cinemo! PH (Converge)
 http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
@@ -650,8 +650,6 @@ https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/mast
 #KODIPROP:inputstream.adaptive.license_key=bd17afb5dc9648a39be79ee3634dd4b8:b475084a1a58857e18480e30fbb0e544
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-kapcha-dash-abscbnono/index.mpd
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/archive/7/7d/20260529140532%21Kapamilya_Online_Live_Logo_2020.svg" group-title="Converge" tvg-id="", Kapamilya Online Live
-
 #EXTINF:-1 tvg-id="kapatid_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfvGO_UhFG1w6_oKAP2BeuqwAFu6PWO8aJb4650biYvovGoWlgykS3jUle&s=10" group-title="Cignal",Kapatid Channel
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8f7a2c913d6b4e5a9f127c8d4e6a1b90:a73d3d1211fb23084c62572706f45397
@@ -807,10 +805,10 @@ https://a196aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/xe8
 #KODIPROP:inputstream.adaptive.license_key=086b401b6a619cdb0e61b2973d315d5a:c3360a5e54c649244b9776f21b9b9384
 https://a196aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/mmlfd2azxy/out/v1/bf22ff4619cf47098a6d5afb25d1dc7c/cenc.mpd
 
-#EXTINF:-1 tvg-id="MYX PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Myxphlogo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",MYX PH
+#EXTINF:-1 tvg-id="MYX PH" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Myxphlogo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",MYX Global
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f40a52a3ac9b4702bdd5b735d910fd2f:35e4893c6e76546085941be3010932d4
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-myxnola-dash-abscbnono/index.mpd
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-myxnola-dash-abscbnono/4bb25ae8-67f1-431b-b0bb-c2ce2b33163e/index.mpd
 
 #EXTINF:-1 tvg-logo="https://eugesqsskkc.exactdn.com/wp-content/uploads/2024/05/NASCAR.png?strip=all&quality=90&webp=85&sharp=1" group-title="" tvg-id="", Nascar
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1197,9 +1195,8 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bfigtl960n/
 #EXTINF:-1 tvg-id="TFCAsia.ph" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwdFV_2uGG31gEUvdeyXHFFtPSEm9EeMeQT25OozJBEQF-TqO6BDxctb20&s=10" group-title="Cignal",TFC Asia
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=9568cc84e1d944f38eac304517eab6fd:2c8306892361e3fba18cb142f31ec775
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-tfcasia-dash-abscbnono/index.mpd
-
+#KODIPROP:inputstream.adaptive.license_key=9568cc84e1d944f38eac304517eab6fd:f12142af8f39b3bab79d3679d3665ebe
+https://d2m3b3hau4eize.cloudfront.net/ts-us-w2-n1/playlist/amg01006-abs-cbn-tfcna-dash-abscbnono/cb543e1f7c6c648d92d43d67d3ef45a4f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac735adb80148b61299bce8c37683f03409a5e5afba358b1ebe85913df6da6b81b55c32e43b19f43c8821da688d70a9b5e8e74f91d9ac4a48d8614d48e9b44936be3301a16236d89bf7792c458c4bdf00c308b70265244288cd392fa5d728842574bf7edc0806bfe1ecbfb4ceb07169933d56ca61ed02ac060a6e55deeaabed150444bd0ae294535a1e8a1c6cd3421b463efbba5f3766b8aac7a1220c869cb6c2f2d828fa87ee5934ff8dc4484b07a5334cd8537f8f7d3d3b5c3e7269b21dad5cb9b324c5d660a16f43ec8fb3d8159b711a9ca006f5f4254bd9b27a7ecb80e6a1725ea815ac75d17b8d58c96de093eb8057139ee69d5015406ab35686fab3ef09e4e2ae36208d3603cfd0b65850faee978a5ea8fe1036df8dc951aaa22eae00f84f35bfd686e0957e0a858352f596eeffe74042678c05c96b5a08526444da1adff94a7523c1477024000f9c58d55939ad4390e4c8e1c3177635e1e8105d87dcb064a4e2dc6139caf067a91032f39a9f6690b0a6e94cae9cc8182c815f82bd798a47476380b37f06b52703e80e2890caf6a1e7a2032ea676547ae495d46fa87bb86f3e13e94cd0ecd3966072dc1f913334f38373453c9926ed658e6de4be8999a1199bbdd1308846efb585d9880893caae8d3c11a5894ab0d630df9d223d63d38d428c43981c471dba9276e765811058fc3249e05d7b5fdc62f8962a941170c8912daccb9c4bc1657e3820434371947287c5d783f09b6cea7076a1abce65a8c2be7ef46e7415b3d2b42d0963f528ffe720f88277b61a8d2a8e1cc9b597ba00af371d97271c53d6c7ebbb8528382b6e0b49366400cdcc4cc26de95aea2e2f7905014676d34888f565376e732e99c0293cb7718dfb9a2c18036fd1be331a8cab521ea28a5c5a831a794efb8913346080c07fec3f5a259dde80814f62fdf1a7455c589b6a028a38dea572bbe59b5d7553baa640537b9aaff178628b0e73724e28b5657d47937b387954328ee078901683b9bb4806a2881c0009d599e9be3305c9e071af1445b739372fb8aba1b068bdb322262a02825a22df7a2b35d5d61e080673123030b676cbb230d7faf0c8ac470c38c5d1af542f463a92e7dd95aaecc56a3a37e9699a6dd8f95f5e13a95767bdc00f51fb163efd48aea31a7521bc5004a8cf0c4adb4d3c7e2d3a5cade121869fec3669caa04f8f78aeb13371f7fdc0a38004d967eeb582b01d2acddadd686c333e871dce5262d0f58e69bd01d8c3c5f27642e8cf4749edc2556667e3fe6d7098dded52f04a9586db416631350521c11e2dffa12d02dd360a2b47734a5d4e7ec76bcec08d792d0b2e1091094066f0e6989a78394e74437d79d9ede603bd6a536e3503d1203b6f78e0b7bcecc2f26b8858877b0b32ac73b3e1860df89e1639827cc62a40f118a7be2fe4b6cdf84536168d271c5990134cc37d1130a931df9213d844c0c316a19c72c922956136a891ba8fba95c2800fe75f95d7b23a6d9add4e71a5b131c5914352b1f3fd9532dc402394fc555d9c87a2a1d4ee2a17279673915df01710f69809b62061c/index.mpd
 #EXTINF:-1 tvg-id"lego" tvg-name="lego" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b3/Abante_Logo.jpg?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=original" group-title="ci",The Lego Channel
 https://dh18i7whff86v.cloudfront.net/index.m3u8
 
