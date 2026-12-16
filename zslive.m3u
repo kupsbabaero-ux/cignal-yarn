@@ -542,3 +542,6 @@ http://136.239.159.20:6610/001/2/ch00000090990000001077/manifest.mpd?AuthInfo=v8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwdFV_2uGG31gEUvdeyXHFFtPSEm9EeMeQT25OozJBEQF-TqO6BDxctb20&s=10" group-title="Converge", TFC Asia
 https://mia6.rocketdns.info:25463/live/LorenaTamayo/5039911146/546785.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/Galaxy_Premium_-_logo.png/revision/latest?cb=20260808160212" group-title="Converge", Galaxy Premium
+https://visionplus-yjip.onrender.com/galaxyprem/index.m3u8
