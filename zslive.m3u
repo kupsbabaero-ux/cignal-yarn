@@ -486,11 +486,6 @@ https://ucdn.mediaquest.com.ph/bpk-tv/travel_channel_sd/default/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=6a2d9f815c744e30b9168f3a7d2c5049:fb07ec8ca16ffdb8b8a045fa4c8aac74
 https://ucdn.mediaquest.com.ph/bpk-tv/tvmaria_prd/default/index.mpd
 
-#EXTINF:-1 tvg-id="tv5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/TV5_Logo_%282021%29.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",TV5 HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9c3e7a516d824f04a9175b8c2e3d7040:524a9c2cec98272f71c347345a3fd12e
-https://ucdn.mediaquest.com.ph/bpk-tv/tv5_hd/default1/index.mpd
-
 #EXTINF:-1 tvg-id="dr_tv5_monde" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/3840px-Logo_TV5_Monde_-_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal",TV5 Monde SD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e6b4c8217a954d309f165c8e2a3d7049:1acbc3a347d31fa2236f180574342e71
@@ -545,3 +540,40 @@ https://mia6.rocketdns.info:25463/live/LorenaTamayo/5039911146/546785.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7a/Galaxy_Premium_-_logo.png/revision/latest?cb=20260808160212" group-title="Converge", Galaxy Premium
 https://visionplus-yjip.onrender.com/galaxyprem/index.m3u8
+
+#EXTINF:-1 tvg-id="CityTV.to" tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQH26jD-iYVpww/company-logo_200_200/company-logo_200_200/0/1630627907614?e=2147483647&v=beta&t=nMR2XMNLFIhW4ElhO55_M-vJjz5fy0Wrf2Y7HYBK9KQ" group-title="Canada",CityTV Toronto
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11111111111111118111000000000000:acfa6946a0db1bc9117c239a4e46ce20
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://ubb-lott4-web-opus.cdn.avp.telus.net/232006004235/vxfmt=dp/manifest.mpd?device_profile=dashvmx
+
+#EXTINF:-1 tvg-id="CityTV.ed" tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQH26jD-iYVpww/company-logo_200_200/company-logo_200_200/0/1630627907614?e=2147483647&v=beta&t=nMR2XMNLFIhW4ElhO55_M-vJjz5fy0Wrf2Y7HYBK9KQ" group-title="Canada",CityTV Edmonton
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11111111111111118111000000000000:ff86380313078be949e4dcb6199adce3
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://ubb-lott-web-opus.cdn.avp.telus.net/232006003198/vxfmt=dp/manifest.mpd?device_profile=dashvmx
+
+#EXTINF:-1 tvg-id="CityTV.ca" tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQH26jD-iYVpww/company-logo_200_200/company-logo_200_200/0/1630627907614?e=2147483647&v=beta&t=nMR2XMNLFIhW4ElhO55_M-vJjz5fy0Wrf2Y7HYBK9KQ" group-title="Canada",CityTV Calgary
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11111111111111118111000000000000:5ef2662855c29a824880ba1ed5084bbc
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://ubb-lott-web-opus.cdn.avp.telus.net/232006003196/vxfmt=dp/manifest.mpd?device_profile=dashvmx
+
+#EXTINF:-1 tvg-id="CityTV.mo" tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQH26jD-iYVpww/company-logo_200_200/company-logo_200_200/0/1630627907614?e=2147483647&v=beta&t=nMR2XMNLFIhW4ElhO55_M-vJjz5fy0Wrf2Y7HYBK9KQ" group-title="Canada",CityTV Montreal
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11111111111111118111000000000000:aa40ae64381108a45d53feb40e078f7a
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://ubb-lott3-web-opus.cdn.avp.telus.net/232006134230/vxfmt=dp/manifest.mpd?device_profile=dashvmx
+
+#EXTINF:-1 group-title="Sports" tvg-name="Sportsnet 360 HD" tvg-id="" tvg-logo="https://photos.newswire.ca/images/20130604_C5201_PHOTO_EN_27536.jpg",Sportsnet 360 HD
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60de674d9db66df9ba090e06871d3554:18071eac168232fc3d45549049c1de6b
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1/d9d54c61efab463981d1a7d04ceeb44c/cenc.mpd
+
