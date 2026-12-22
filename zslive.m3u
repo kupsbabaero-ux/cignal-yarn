@@ -20,6 +20,12 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/had92wa4sw/
 #KODIPROP:inputstream.adaptive.license_key=e9c4f7312a854d69b0137f6e8c2a5490:1105fa92173b06885be336b887bc4d26
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_onesportsplus_hd1/default/index.mpd
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cf5f9962-2aa6-4d6c-ad48-493d36996bd2/djuavra-3e2e2888-7143-4b2a-a453-552754771976.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jZjVmOTk2Mi0yYWE2LTRkNmMtYWQ0OC00OTNkMzY5OTZiZDIvZGp1YXZyYS0zZTJlMjg4OC03MTQzLTRiMmEtYTQ1My01NTI3NTQ3NzE5NzYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.WpPsXxEmoo6CDFlXHYr6v5N8ikptiQYoQ51sBmF2It4" group-title="Cignal", FX HD
+https://zeustv5.netlify.app/stream-proxy/4.30.180.36:8420/fx/index.m3u8?token=test
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2014_Disney_Channel_logo.svg/1280px-2014_Disney_Channel_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal", Disney Channel
+https://zeustv5.netlify.app/stream-proxy/4.30.180.36:8420/disneychannel/index.m3u8?token=test
+
 #EXTINF:-1 tvg-id="knowledge_channel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdzq3NNpKSg27tMLfENekY3r-6qWl3gN1xiXTeKWVJIJhBqU1AAKIzYeI&s=10" group-title="Cignal",Knowledge Channel SD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=84d2f6917b354c08a9163e5d8f2a7049:192c69ef479dd7e3fccc908d6c5dbb3a
