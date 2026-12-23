@@ -41,6 +41,9 @@ https://ucdn.mediaquest.com.ph/bpk-tv/pl_sdi2/default/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=c7e5a2199d644b318f702a6c4e5d8139:300778996b5a71594db508982256f365
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_axn_sd/default/index.mpd
 
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://cdn.creativefabrica.com/2023/08/11/Barbie-and-Friends-Fonts-76669280-1.png", Barbie and Friends
+https://d1xqdnwy1bo05f.cloudfront.net/barb.m3u8
+
 #EXTINF:-1 tvg-id="cg_bbcearth_hd1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/BBC_Earth.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",BBC Earth HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4f9c6e217a354d80b9268e5c3f1a7042:41b33eebbacf91fe6c86bd28081bf3fd
