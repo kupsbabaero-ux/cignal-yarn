@@ -23,6 +23,14 @@ https://zeustv5.netlify.app/stream-proxy/23.237.104.106:8080/USA_BOOMERANG/index
 #KODIPROP:inputstream.adaptive.license_key=2cb40ffce7ac42ed8811c5f1706c6393:baaf2f1aea9ef33c27c67444208a1cd3
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/had92wa4sw/out/v1/4f754d04b2e84059a1f473a76416dfd3/cenc.mpd
 
+#EXTINF:-1 group-title="MOVIE" tvg-id="" tvg-logo="https://i.imgur.com/c4XvwO2.png",tvN Movies
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e269c8aa32ad77eb83068312343d610:d12ccebafbba2a535d88a3087f884252
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_ott.mpd
+
 #EXTINF:-1 tvg-id="onesports+" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/OneSportsPlus_logo.svg/3840px-OneSportsPlus_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal",One Sports + HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
