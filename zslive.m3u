@@ -5,6 +5,9 @@
 #KODIPROP:inputstream.adaptive.license_key=f3a8c9126e544d809b312c7f5a8e6140:43f5361983896b47ff01b4f77c5dbf3f
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_a2z/default/index.mpd
 
+#EXTINF:-1 tvg-id="arirang_sd" tvg-logo="https://images.squarespace-cdn.com/content/v1/63a49c652619a84a20769d93/3d3acbcf-5b20-43fc-8b2b-14bde303a697/Aliwko_logo.png?format=1500w" group-title="Cignal",Aliwko
+https://1nox1-adobo.hf.space/arayko.m3u8
+
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/KhnbbGtCE3AXUUdON2H8Z_BM40rcm0XK3-3YpdZ_45AcAe5N8Bhl7c1D_oOgFqlGHlb3ArVI=s900-c-k-c0x00ffffff-no-rj" group-title="Converge", ALLTV2 
 https://zeustv5.netlify.app/stream-proxy/136.239.158.10:6610/001/2/ch00000090990000001179/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bow35sHUcBhGBpxqddBGYEnytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001415&contentid=ch00000000000000001415&videoid=ch00000090990000001179&recommendtype=0&userid=1205050496206&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=02WMA0HI2O3AXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
