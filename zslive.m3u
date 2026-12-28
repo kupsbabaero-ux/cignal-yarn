@@ -6,10 +6,10 @@
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_a2z/default/index.mpd
 
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/KhnbbGtCE3AXUUdON2H8Z_BM40rcm0XK3-3YpdZ_45AcAe5N8Bhl7c1D_oOgFqlGHlb3ArVI=s900-c-k-c0x00ffffff-no-rj" group-title="Converge", ALLTV2 
-http://136.239.158.10:6610/001/2/ch00000090990000001179/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bow35sHUcBhGBpxqddBGYEnytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001415&contentid=ch00000000000000001415&videoid=ch00000090990000001179&recommendtype=0&userid=1205050496206&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=02WMA0HI2O3AXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+https://zeustv5.netlify.app/stream-proxy/136.239.158.10:6610/001/2/ch00000090990000001179/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bow35sHUcBhGBpxqddBGYEnytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001415&contentid=ch00000000000000001415&videoid=ch00000090990000001179&recommendtype=0&userid=1205050496206&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=02WMA0HI2O3AXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 #EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/ABS-CBN_News_Channel_%282015%29.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", ANC PH
-http://136.239.158.18:6610/001/2/ch00000090990000001216/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoK2PIan60vhUUxnwtpVvgcytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001436&contentid=ch00000000000000001436&videoid=ch00000090990000001216&recommendtype=0&userid=1365005241451&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=4U9VQT70SCCXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+https://zeustv5.netlify.app/stream-proxy/136.239.158.18:6610/001/2/ch00000090990000001216/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoK2PIan60vhUUxnwtpVvgcytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001436&contentid=ch00000000000000001436&videoid=ch00000090990000001216&recommendtype=0&userid=1365005241451&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=4U9VQT70SCCXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 #EXTINF:-1 tvg-id="cg_animal_planet_sd" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Animal_Planet_logo.svg/3840px-Animal_Planet_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal",Animal Planet SD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -17,9 +17,7 @@ http://136.239.158.18:6610/001/2/ch00000090990000001216/manifest.mpd?AuthInfo=v8
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_animal_planet_sd/default/index.mpd
 
 #EXTINF:-1 tvg-id="cg_animax_sd_new" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/Animax-logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",Animax SD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7d3f5916c844b209e158f3a7d5c2046:021fe5515e7dfb1a00a98d51abd0cb7f
-https://ucdn.mediaquest.com.ph/bpk-tv/cg_animax_sd_new/default/index.mpd
+https://cdn2.wewatch.asia/b3A9WTJsa1BUazNNVFJHUXpsRE1qWTBNRFEzTkRBNU9URkRORUl3TVRWR01VWkVRakV6Sm5OMFBXeHBkbVVtYzNSNVBXaHNjdyUzZCUzZCZ0b2s9Njk3YmU0ODE1ZWNiNjc2ZjBhNjk2ZTNjNzZhMWRiM2U2YTA5YzYyOCZkZXZpZD1kY2ZhZWZhNzNhNjM4ZGZhMmNjZGM2M2VmNzUyZTVjNw==/1080P_h264_master.m3u8
 
 #EXTINF:-1 tvg-id="arirang_sd" tvg-logo="https://cdn.theorg.com/78660ec3-1157-4f38-9256-81a539d3d3ca_medium.jpg" group-title="Cignal",Arirang
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -54,6 +52,12 @@ https://ucdn.mediaquest.com.ph/bpk-tv/cg_bbcearth_hd1/default/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=34880f56627c11ee8c990242ac120002:c23677c829bb244b79a3dc09ffd88ca0
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_bbclifestyle/default/index.mpd
+
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/BBC_One_%282002%29.svg/3840px-BBC_One_%282002%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail", BBC One
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/BBC_Two_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", BBC Two
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="bbcworld_news_sd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/BBC_World_News_2022_%28Boxed%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",BBC World News SD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -162,6 +166,11 @@ https://ucdn.mediaquest.com.ph/bpk-tv/discovery/default/index.mpd
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2014_Disney_Channel_logo.svg/1280px-2014_Disney_Channel_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal", Disney Channel
 https://zeustv5.netlify.app/stream-proxy/4.30.180.36:8420/disneychannel/index.m3u8?token=test
+
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/3840px-2024_Disney_Jr._Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Disney Jr.
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=44875398e74743caabb7278f2b63433f:a1e2ad6d895feb2a609683324dd0b93c
+https://cache1.zapitv.com/live/eds_c2/DISNEYJR/dash_live_ez/DISNEYJR.mpd
 
 #EXTINF:-1 tvg-id="cg_dreamworks_hd1" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/23/DreamWorks_Channel_2.svg/revision/latest?cb=20160531154507" group-title="Cignal",DreamWorks HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -306,6 +315,9 @@ https://ucdn.mediaquest.com.ph/bpk-tv/kix_hd1/default/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=84d2f6917b354c08a9163e5d8f2a7049:192c69ef479dd7e3fccc908d6c5dbb3a
 https://ucdn.mediaquest.com.ph/bpk-tv/knowledge_channel/default/index.mpd
 
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/3840px-Logo_Lifetime_2020.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail", Lifetime Movies
+https://zeustv5.netlify.app/stream-proxy/23.237.104.27:8080/USA_LMN/index.m3u8
+
 #EXTINF:-1 tvg-id="dr_lifetime" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/3840px-Logo_Lifetime_2020.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal",Lifetime SD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b9e6a3214c754f908d165a3c7e2f6048:32300d9517f91a4acb747d360768dd00
@@ -315,6 +327,9 @@ https://ucdn.mediaquest.com.ph/bpk-tv/dr_lifetime/default/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e2c9a5748b314f60a9276d5e3c1f8042:c845cc41e3826b6d880b802911eb43f9
 https://ucdn.mediaquest.com.ph/bpk-tv/lotusmacau_prd/default/index.mpd
+
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/80/MBC_America_logo_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20251107000554", MBC America
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5c/MN%2B_HD.jpg" group-title="MOVIE",MN+ 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
@@ -412,6 +427,9 @@ https://ucdn.mediaquest.com.ph/bpk-tv/dr_nickjr/default/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=81f3e6924c754a08b9215d7e9c3f6048:094cd48e9729cb8bcb0e03e848fc8751
 https://ucdn.mediaquest.com.ph/bpk-tv/dr_nickelodeon/default/index.mpd
 
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Nicktoons_logo_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", Nicktoons
+https://zeustv5.netlify.app/stream-proxy/41.205.93.154/NICKTOONS/index.m3u8
+
 #EXTINF:-1 tvg-id="onenews_hd1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/OneNewsPH_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",One News HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d5c8a2914e734b609f127a3d6c5e8048:11368a3b001407d65a85b4edb410ecdd
@@ -464,6 +482,9 @@ https://ucdn.mediaquest.com.ph/bpk-tv/cg_ptv4_sd/default/index.mpd
 
 #EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://occ-0-2794-2219.1.nflxso.net/dnm/api/v6/S4oi7EPZbv2UEPaukW54OORa0S8/AAAABQyVYWZ4h5E5-AmVUbHSK92m0EblPppCxWchBfDlhxIMxodu03vGAfAfZ99Jj8JF54fSZH9q5OjNWoRFaAoreOkdFfCJ-oISMJQ.png?r=c78", Rainbow Ruby
 https://dt9mwqwe98q7o.cloudfront.net/master.m3u8
+
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Logo_of_Real_America%27s_Voice.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", Real America's Voice 
+https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
 
 #EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://s13686.pcdn.co/wp-content/uploads/2025/12/reelz-channel-logo-white.png", Reelz
 https://cdn.katapy.io/cache/stream/reelztv/reelztv/playlist.m3u8
