@@ -5,6 +5,9 @@
 #KODIPROP:inputstream.adaptive.license_key=f3a8c9126e544d809b312c7f5a8e6140:43f5361983896b47ff01b4f77c5dbf3f
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_a2z/default/index.mpd
 
+#EXTINF:-1 tvg-id="arirang_sd" tvg-logo="" group-title="Cignal", Ricky & Morty
+https://usa.aswim.workers.dev/https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
+
 #EXTINF:-1 tvg-id="arirang_sd" tvg-logo="https://images.squarespace-cdn.com/content/v1/63a49c652619a84a20769d93/3d3acbcf-5b20-43fc-8b2b-14bde303a697/Aliwko_logo.png?format=1500w" group-title="Cignal",Aliwko
 https://1nox1-adobo.hf.space/arayko.m3u8
 
