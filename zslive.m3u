@@ -170,7 +170,7 @@ https://ucdn.mediaquest.com.ph/bpk-tv/discovery/default/index.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2014_Disney_Channel_logo.svg/1280px-2014_Disney_Channel_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal", Disney Channel
 https://zeustv5.netlify.app/stream-proxy/4.30.180.36:8420/disneychannel/index.m3u8?token=test
 
-#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/3840px-2024_Disney_Jr._Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Disney Jr.
+#EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/3840px-2024_Disney_Jr._Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Disney Channel on Disney Jr.
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=44875398e74743caabb7278f2b63433f:a1e2ad6d895feb2a609683324dd0b93c
 https://cache1.zapitv.com/live/eds_c2/DISNEYJR/dash_live_ez/DISNEYJR.mpd
@@ -290,7 +290,7 @@ https://ucdn.mediaquest.com.ph/bpk-tv/cg_hitsnow/default/index.mpd
 https://ucdn.mediaquest.com.ph/bpk-tv/ibc13_sd_new/default/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XETRxUk.png" group-title="Converge", Jeepney TV
-http://136.239.158.10:6610/001/2/ch00000090990000001250/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpGbNnk2H5Bi8k4yR%2B9AHGFytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001546&contentid=ch00000000000000001546&videoid=ch00000090990000001250&recommendtype=0&userid=1870820485634&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=6T45HYQ6YE3XXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+https://zeustv5.netlify.app/stream-proxy/136.239.158.10:6610/001/2/ch00000090990000001250/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpGbNnk2H5Bi8k4yR%2B9AHGFytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001546&contentid=ch00000000000000001546&videoid=ch00000090990000001250&recommendtype=0&userid=1870820485634&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=6T45HYQ6YE3XXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/KPChannel.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Converge" tvg-id="", Kapamilya Channel HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
