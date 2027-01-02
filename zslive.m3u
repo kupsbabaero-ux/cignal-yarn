@@ -5,9 +5,6 @@
 #KODIPROP:inputstream.adaptive.license_key=f3a8c9126e544d809b312c7f5a8e6140:43f5361983896b47ff01b4f77c5dbf3f
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_a2z/default/index.mpd
 
-#EXTINF:-1 tvg-id="arirang_sd" tvg-logo="" group-title="Cignal", Ricky & Morty
-https://usa.aswim.workers.dev/https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
-
 #EXTINF:-1 tvg-id="arirang_sd" tvg-logo="https://images.squarespace-cdn.com/content/v1/63a49c652619a84a20769d93/3d3acbcf-5b20-43fc-8b2b-14bde303a697/Aliwko_logo.png?format=1500w" group-title="Cignal",Aliwko
 https://1nox1-adobo.hf.space/arayko.m3u8
 
@@ -17,10 +14,10 @@ https://zeustv5.netlify.app/stream-proxy/136.239.158.10:6610/001/2/ch00000090990
 #EXTINF:-1 group-title="Converge" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/ABS-CBN_News_Channel_%282015%29.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", ANC PH
 https://zeustv5.netlify.app/stream-proxy/136.239.158.18:6610/001/2/ch00000090990000001216/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoK2PIan60vhUUxnwtpVvgcytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001436&contentid=ch00000000000000001436&videoid=ch00000090990000001216&recommendtype=0&userid=1365005241451&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=4U9VQT70SCCXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
-#EXTINF:-1 tvg-id="cg_animal_planet_sd" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Animal_Planet_logo.svg/3840px-Animal_Planet_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Cignal",Animal Planet SD
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/tv5network/images/7/70/Kapatid_Livestream_%282026%29.png/revision/latest?cb=20260104130305" group-title="Cignal", Kapatid Live
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3c8e5a927d414b069f236a5c8e1d7049:a9b9198bf7b116b30492aea4dc471122
-https://ucdn.mediaquest.com.ph/bpk-tv/cg_animal_planet_sd/default/index.mpd
+#KODIPROP:inputstream.adaptive.license_key=dbf670bed2ea4905a114557e90e7ffb6:616059bec8dfb27f3524b7e7c31b6cff
+https://ucdn.mediaquest.com.ph/bpk-tv/pphd_sdi1/default/index.mpd
 
 #EXTINF:-1 tvg-id="cg_animax_sd_new" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/Animax-logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Cignal",Animax SD
 https://cdn2.wewatch.asia/b3A9WTJsa1BUazNNVFJHUXpsRE1qWTBNRFEzTkRBNU9URkRORUl3TVRWR01VWkVRakV6Sm5OMFBXeHBkbVVtYzNSNVBXaHNjdyUzZCUzZCZ0b2s9Njk3YmU0ODE1ZWNiNjc2ZjBhNjk2ZTNjNzZhMWRiM2U2YTA5YzYyOCZkZXZpZD1kY2ZhZWZhNzNhNjM4ZGZhMmNjZGM2M2VmNzUyZTVjNw==/1080P_h264_master.m3u8
